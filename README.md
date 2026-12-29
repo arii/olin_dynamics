@@ -1,3 +1,5 @@
+> **Historical repository.** Last updated December 2017. Kept for reference only and not maintained. Setup steps may no longer work.
+
 # dynamics
 Code repository for ENGR 2340
 
